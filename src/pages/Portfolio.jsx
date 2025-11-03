@@ -21,7 +21,6 @@ import img16 from "../assets/logo/banner6.jpg";
 import img17 from "../assets/logo/banner7.jpg";
 import img18 from "../assets/logo/banner8.jpg";
 import img19 from "../assets/logo/banner9.jpg";
-import img20 from "../assets/logo/banner10.jpg";
 
 const Portfolio = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null);
@@ -29,7 +28,7 @@ const Portfolio = () => {
   // 🖼️ Add all images here
   const allImages = [
     img1, img2, img3, img4, img5, img6, img7, img8, img9, img10,
-    img11, img12, img13, img14, img15, img16, img17, img18, img19, img20,
+    img11, img12, img13, img14, img15, img16, img17, img18, img19
   ];
 
   return (
