@@ -1,14 +1,4 @@
-import p1 from '../assets/logo/politicalbanner1.jpg';
-import p2 from '../assets/logo/politicalbanner2.jpg';
-import p3 from '../assets/logo/politicalbanner3.jpg';
-import p4 from '../assets/logo/politicalbanner4.jpg';
-import p5 from '../assets/logo/politicalbanner5.jpg';
-import p6 from '../assets/logo/politicalbanner6.jpg';
-import p7 from '../assets/logo/politicalbanner7.jpg';
-import p8 from '../assets/logo/politicalbanner8.jpg';
-import p9 from '../assets/logo/politicalbanner9.jpg';
-import p10 from '../assets/logo/politicalbanner10.jpg';
-
+// Existing Banners
 import b1 from '../assets/logo/banner1.jpg';
 import b2 from '../assets/logo/banner2.jpg';
 import b3 from '../assets/logo/banner3.jpg';
@@ -18,7 +8,18 @@ import b6 from '../assets/logo/banner6.jpg';
 import b7 from '../assets/logo/banner7.jpg';
 import b8 from '../assets/logo/banner8.jpg';
 import b9 from '../assets/logo/banner9.jpg';
+import b10 from '../assets/logo/banner10.jpg';
+import b11 from '../assets/logo/banner11.jpg';
 
+// New Trinetra Creatives
+import tMain from '../assets/logo/trinetra.jpg.jpeg';
+import t1 from '../assets/logo/trinetra1.jpg.jpeg';
+import t3 from '../assets/logo/trinetra3.jpg.jpeg';
+import t4 from '../assets/logo/trinetra4.jpg.jpeg';
+import t5 from '../assets/logo/trinetra5.jpg.jpeg';
+import t7 from '../assets/logo/trinetra7.jpg.jpeg';
+
+// Brand Assets
 import aboutImg from '../assets/logo/abouttrinetra2.png';
 import logoImg from '../assets/logo/logotrinetra2.png';
 
@@ -36,89 +37,57 @@ export const PORTFOLIO_CATEGORIES = [
 ];
 
 export const PORTFOLIO_ITEMS = [
-  // Political Banners
+  // New Trinetra Design Showcase Items
   {
-    id: 'pol-1',
-    title: 'Election Campaign Flex Banner',
-    category: 'Political Design',
-    image: p1,
-    description: 'High impact campaign graphic designed for outdoor flex print.',
-    tags: ['Political Design', 'Banner', 'Flex'],
+    id: 'tri-main',
+    title: 'Trinetra Digital Official Creative',
+    category: 'Social Media',
+    image: tMain,
+    description: 'High impact custom digital creative for brand promotions.',
+    tags: ['Social Media', 'Banner'],
   },
   {
-    id: 'pol-2',
-    title: 'Leadership Speech Event Banner',
-    category: 'Political Design',
-    image: p2,
-    description: 'Vibrant political event announcement poster.',
-    tags: ['Political Design', 'Festival Design'],
+    id: 'tri-1',
+    title: 'Trinetra Branding Special Poster',
+    category: 'Banner',
+    image: t1,
+    description: 'Vibrant promotional banner design crafted with high contrast typography.',
+    tags: ['Banner', 'Social Media'],
   },
   {
-    id: 'pol-3',
-    title: 'Youth Wing Political Poster',
-    category: 'Political Design',
-    image: p3,
-    description: 'Dynamic leadership greeting banner created for social media.',
-    tags: ['Political Design', 'Social Media'],
+    id: 'tri-3',
+    title: 'Trinetra Commercial Offer Creative',
+    category: 'Social Media',
+    image: t3,
+    description: 'Custom social media graphic designed for maximum engagement.',
+    tags: ['Social Media', 'Festival Design'],
   },
   {
-    id: 'pol-4',
-    title: 'Public Rally Campaign Graphic',
+    id: 'tri-4',
+    title: 'Trinetra Digital Marketing Banner',
+    category: 'Banner',
+    image: t4,
+    description: 'High converting digital banner for multi-channel marketing.',
+    tags: ['Banner', 'Social Media'],
+  },
+  {
+    id: 'tri-5',
+    title: 'Trinetra Event & Festival Creative',
+    category: 'Festival Design',
+    image: t5,
+    description: 'Rich cultural festival poster designed with customized branding frames.',
+    tags: ['Festival Design', 'Social Media'],
+  },
+  {
+    id: 'tri-7',
+    title: 'Trinetra Executive Showcase Graphic',
     category: 'Political Design',
-    image: p4,
-    description: 'Large scale campaign rally visual design.',
+    image: t7,
+    description: 'Impactful campaign and event announcement banner.',
     tags: ['Political Design', 'Banner'],
-  },
-  {
-    id: 'pol-5',
-    title: 'Party Convention Announcement',
-    category: 'Political Design',
-    image: p5,
-    description: 'Official political conference banner graphic.',
-    tags: ['Political Design', 'Banner'],
-  },
-  {
-    id: 'pol-6',
-    title: 'Candidate Profile Showcase',
-    category: 'Political Design',
-    image: p6,
-    description: 'Sleek candidate digital banner featuring key achievements.',
-    tags: ['Political Design', 'Social Media'],
-  },
-  {
-    id: 'pol-7',
-    title: 'Constituency Greetings Poster',
-    category: 'Political Design',
-    image: p7,
-    description: 'Festival greeting graphic integrated with leader profile.',
-    tags: ['Political Design', 'Festival Design'],
-  },
-  {
-    id: 'pol-8',
-    title: 'Election Manifest Promotion',
-    category: 'Political Design',
-    image: p8,
-    description: 'Clean typographic political banner design.',
-    tags: ['Political Design', 'Banner'],
-  },
-  {
-    id: 'pol-9',
-    title: 'Victory Rally Celebration Banner',
-    category: 'Political Design',
-    image: p9,
-    description: 'Celebratory campaign banner design with custom typography.',
-    tags: ['Political Design', 'Banner'],
-  },
-  {
-    id: 'pol-10',
-    title: 'Public Welfare Drive Banner',
-    category: 'Political Design',
-    image: p10,
-    description: 'Community awareness drive graphic design.',
-    tags: ['Political Design', 'Festival Design'],
   },
 
-  // General & Promotional Banners
+  // Banners 1 - 11
   {
     id: 'ban-1',
     title: 'Grand Festival Special Creative',
@@ -191,8 +160,24 @@ export const PORTFOLIO_ITEMS = [
     description: 'Composite showcase poster illustrating Trinetra design mastery.',
     tags: ['Banner', 'Logo'],
   },
+  {
+    id: 'ban-10',
+    title: 'Premium Brand Flex Hoarding',
+    category: 'Banner',
+    image: b10,
+    description: 'Large scale outdoor promotional flex design.',
+    tags: ['Banner', 'Social Media'],
+  },
+  {
+    id: 'ban-11',
+    title: 'Special Event Greeting Graphic',
+    category: 'Festival Design',
+    image: b11,
+    description: 'Customized greeting banner for social media distribution.',
+    tags: ['Festival Design', 'Social Media'],
+  },
 
-  // Logo & Branding Showcase
+  // Logo & Master Showcase
   {
     id: 'logo-1',
     title: 'Trinetra Digital Official Emblem & Logo',

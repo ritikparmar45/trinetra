@@ -1,6 +1,6 @@
 import finalBanner1 from '../assets/logo/banner1.jpg';
 import finalBanner5 from '../assets/logo/banner5.jpg';
-import finalPol1 from '../assets/logo/politicalbanner1.jpg';
+import finalTrinetra1 from '../assets/logo/trinetra1.jpg.jpeg';
 
 export const BEFORE_AFTER_ITEMS = [
   {
@@ -25,12 +25,12 @@ export const BEFORE_AFTER_ITEMS = [
   },
   {
     id: 'ba-3',
-    title: 'Political Campaign Event Poster',
+    title: 'Trinetra Event Poster',
     category: 'Campaign Poster Elevation',
     beforeLabel: 'Standard Photo Template',
     afterLabel: 'Trinetra Executive Banner',
     beforeImage: 'https://images.unsplash.com/photo-1572949645841-094f3a9c4c94?w=800&auto=format&fit=crop&q=80',
-    afterImage: finalPol1,
+    afterImage: finalTrinetra1,
     description: 'Polished color grading, lighting accents, and commanding headline graphics.',
   },
 ];

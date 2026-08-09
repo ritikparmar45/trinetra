@@ -1,6 +1,6 @@
 import React from 'react';
 import { TESTIMONIALS } from '../data/testimonialsData';
-import { Star, Quote, Sparkles } from 'lucide-react';
+import { Star, Quote, Sparkles, UserCheck } from 'lucide-react';
 
 const TestimonialsSection = () => {
   return (
@@ -46,13 +46,11 @@ const TestimonialsSection = () => {
                 </p>
               </div>
 
-              {/* Client Info */}
+              {/* Client Info (Without Photos) */}
               <div className="flex items-center space-x-3 pt-4 border-t border-zinc-800">
-                <img
-                  src={item.avatar}
-                  alt={item.name}
-                  className="w-10 h-10 rounded-full object-cover border border-red-500/40"
-                />
+                <div className="w-10 h-10 rounded-full bg-red-600/10 border border-red-500/30 text-red-500 flex items-center justify-center shrink-0">
+                  <UserCheck className="w-5 h-5" />
+                </div>
                 <div>
                   <h4 className="text-sm font-bold text-white group-hover:text-red-400 transition-colors">
                     {item.name}

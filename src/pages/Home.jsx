@@ -5,7 +5,6 @@ import ServicesSection from '../components/ServicesSection';
 import PackagesSection from '../components/PackagesSection';
 import PortfolioSection from '../components/PortfolioSection';
 import ReelsShowcase from '../components/ReelsShowcase';
-import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import TestimonialsSection from '../components/TestimonialsSection';
 import WhyChooseUs from '../components/WhyChooseUs';
 import ContactSection from '../components/ContactSection';
@@ -30,9 +29,6 @@ function Home() {
 
       {/* Reels 9:16 Showcase */}
       <ReelsShowcase />
-
-      {/* Before & After Design Transformation Slider */}
-      <BeforeAfterSlider />
 
       {/* Client Reviews */}
       <TestimonialsSection />

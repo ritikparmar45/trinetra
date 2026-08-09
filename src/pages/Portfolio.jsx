@@ -1,6 +1,5 @@
 import React from 'react';
 import PortfolioSection from '../components/PortfolioSection';
-import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles } from 'lucide-react';
 
@@ -25,9 +24,6 @@ function Portfolio() {
 
       {/* Interactive Gallery & Filter Tabs */}
       <PortfolioSection />
-
-      {/* Before & After Interactive Slider */}
-      <BeforeAfterSlider />
 
       {/* Next Navigation Banner */}
       <section className="py-12 bg-zinc-900 border-t border-zinc-800 text-center">

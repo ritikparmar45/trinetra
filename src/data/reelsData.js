@@ -1,8 +1,8 @@
 import r1Cover from '../assets/logo/banner1.jpg';
 import r2Cover from '../assets/logo/banner5.jpg';
 import r3Cover from '../assets/logo/banner9.jpg';
-import r4Cover from '../assets/logo/politicalbanner1.jpg';
-import r5Cover from '../assets/logo/politicalbanner6.jpg';
+import r4Cover from '../assets/logo/trinetra1.jpg.jpeg';
+import r5Cover from '../assets/logo/trinetra5.jpg.jpeg';
 
 export const REELS_DATA = [
   {
@@ -40,8 +40,8 @@ export const REELS_DATA = [
   },
   {
     id: 'reel-4',
-    title: 'Political Campaign Event Highlights',
-    category: 'Political Reel',
+    title: 'Trinetra Special Reel Edit',
+    category: 'Special Reel',
     duration: '0:45',
     views: '63.1K',
     likes: '5.1K',
