@@ -32,6 +32,9 @@ import cricketFlex from '../assets/logo/cricket tournament flex banner.jpg.jpeg'
 import cricketFlexHD from '../assets/logo/cricket tournament flex 5656.png';
 import sammelan1 from '../assets/logo/sammelan hadlay kalan ajay parmar.jpg.jpeg';
 import shajapur from '../assets/logo/shajapur MP22.jpg.jpeg';
+import backFlex1 from '../assets/logo/back flex kunal bhaiya.jpg.jpeg';
+import backFlex2 from '../assets/logo/back flex kunal bhaiya7.jpg.jpeg';
+import jayant from '../assets/logo/jayant bhaiya.jpg.jpeg';
 
 // Brand Assets
 import aboutImg from '../assets/logo/abouttrinetra2.png';
@@ -111,6 +114,31 @@ export const PORTFOLIO_ITEMS = [
   },
 
   // ─── New Trinetra Creatives ───────────────────────────
+  // ─── Additional Images ─────────────────────────────────────
+  {
+    id: 'pf-5',
+    title: 'Back Flex Kunal Bhaiya Design 1',
+    category: 'Print & Flex',
+    image: backFlex1,
+    description: 'Custom back flex design for Kunal Bhaiya project.',
+    tags: ['Print & Flex'],
+  },
+  {
+    id: 'pf-6',
+    title: 'Back Flex Kunal Bhaiya Design 2',
+    category: 'Print & Flex',
+    image: backFlex2,
+    description: 'Additional back flex design variation for Kunal Bhaiya.',
+    tags: ['Print & Flex'],
+  },
+  {
+    id: 'pf-7',
+    title: 'Jayant Bhaiya Creative',
+    category: 'Social Media',
+    image: jayant,
+    description: 'Social media graphic featuring Jayant Bhaiya.',
+    tags: ['Social Media'],
+  },
   {
     id: 'tri-main',
     title: 'Trinetra Digital Official Creative',

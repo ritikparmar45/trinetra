@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Zap, Palette, DollarSign, RefreshCw, Award, Headphones, Sparkles } from 'lucide-react';
 
 const features = [
@@ -53,6 +53,9 @@ const features = [
 ];
 
 const WhyChooseUs = () => {
+  const [showAll, setShowAll] = useState(false);
+  const displayedFeatures = showAll ? features : features.slice(0, 4);
+
   return (
     <section id="why-us" className="py-20 bg-zinc-950 dark:bg-black text-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -74,7 +77,7 @@ const WhyChooseUs = () => {
 
         {/* Features Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {features.map((item) => {
+          {displayedFeatures.map((item) => {
             const IconComp = item.icon;
             return (
               <div
@@ -93,6 +96,16 @@ const WhyChooseUs = () => {
               </div>
             );
           })}
+        </div>
+
+        {/* Show More / Show Less button for mobile */}
+        <div className="flex justify-center mt-6 sm:hidden">
+          <button
+            onClick={() => setShowAll(!showAll)}
+            className="px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-md transition-colors"
+          >
+            {showAll ? 'Show Less' : 'Show More'}
+          </button>
         </div>
 
       </div>
