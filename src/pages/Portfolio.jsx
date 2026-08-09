@@ -1,96 +1,46 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import React from 'react';
+import PortfolioSection from '../components/PortfolioSection';
+import BeforeAfterSlider from '../components/BeforeAfterSlider';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Sparkles } from 'lucide-react';
 
-import img1 from "../assets/logo/politicalbanner1.jpg";
-import img2 from "../assets/logo/politicalbanner2.jpg";
-import img3 from "../assets/logo/politicalbanner3.jpg";
-import img4 from "../assets/logo/politicalbanner4.jpg";
-import img5 from "../assets/logo/politicalbanner5.jpg";
-import img6 from "../assets/logo/politicalbanner6.jpg";
-import img7 from "../assets/logo/politicalbanner7.jpg";
-import img8 from "../assets/logo/politicalbanner8.jpg";
-import img9 from "../assets/logo/politicalbanner9.jpg";
-import img10 from "../assets/logo/politicalbanner10.jpg";
-
-import img11 from "../assets/logo/banner1.jpg";
-import img12 from "../assets/logo/banner2.jpg";
-import img13 from "../assets/logo/banner3.jpg";
-import img14 from "../assets/logo/banner4.jpg";
-import img15 from "../assets/logo/banner5.jpg";
-import img16 from "../assets/logo/banner6.jpg";
-import img17 from "../assets/logo/banner7.jpg";
-import img18 from "../assets/logo/banner8.jpg";
-import img19 from "../assets/logo/banner9.jpg";
-
-const Portfolio = () => {
-  const [fullscreenImage, setFullscreenImage] = useState(null);
-
-  // 🖼️ Add all images here
-  const allImages = [
-    img1, img2, img3, img4, img5, img6, img7, img8, img9, img10,
-    img11, img12, img13, img14, img15, img16, img17, img18, img19
-  ];
-
+function Portfolio() {
   return (
-    <section className="py-16 bg-gray-50 text-center" id="portfolio">
-      <h2 className="text-4xl font-bold mb-8 text-gray-800">
-        Our <span className="text-red-600">Portfolio</span>
-      </h2>
-      <p className="text-gray-600 mb-12">
-        Explore our creative design works — banners, flex, posters, and more.
-      </p>
-
-      {/* === Image Grid === */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-6xl mx-auto px-4">
-        {allImages.map((img, index) => (
-          <div
-            key={index}
-            className="relative overflow-hidden rounded-2xl shadow-md hover:shadow-2xl bg-white cursor-pointer group"
-            onClick={() => setFullscreenImage(img)}
-          >
-            <img
-              src={img}
-              alt={`Design ${index + 1}`}
-              className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
-            />
-            <div className="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-500">
-              <p className="text-white text-lg font-semibold">View Full</p>
-            </div>
+    <div className="min-h-screen bg-zinc-950 text-white">
+      {/* Header Banner */}
+      <section className="py-16 bg-gradient-to-b from-zinc-900 to-zinc-950 border-b border-zinc-800 text-center relative overflow-hidden">
+        <div className="max-w-4xl mx-auto px-4 relative z-10">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/20 text-red-400 text-xs font-semibold uppercase tracking-wider mb-4">
+            <Sparkles className="w-3.5 h-3.5 text-red-500" />
+            <span>Design Portfolio Showcase</span>
           </div>
-        ))}
-      </div>
-
-      {/* === Fullscreen Viewer === */}
-      {fullscreenImage && (
-        <div
-          className="fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4"
-          onClick={() => setFullscreenImage(null)}
-        >
-          <img
-            src={fullscreenImage}
-            alt="Full"
-            className="max-w-full max-h-[90vh] rounded-xl shadow-2xl object-contain"
-          />
-          <button
-            className="absolute top-4 right-6 text-white text-4xl font-bold hover:text-red-400 transition"
-            onClick={() => setFullscreenImage(null)}
-          >
-            ×
-          </button>
+          <h1 className="text-4xl sm:text-5xl font-black text-white tracking-tight mb-4">
+            Our Master <span className="text-red-500">Portfolio</span>
+          </h1>
+          <p className="text-base sm:text-lg text-zinc-300">
+            Browse our work across political banners, festival posters, logo designs, packaging, and digital creatives.
+          </p>
         </div>
-      )}
+      </section>
 
-      {/* === Go to Contact Button === */}
-      <section className="text-center py-10 bg-gray-50">
+      {/* Interactive Gallery & Filter Tabs */}
+      <PortfolioSection />
+
+      {/* Before & After Interactive Slider */}
+      <BeforeAfterSlider />
+
+      {/* Next Navigation Banner */}
+      <section className="py-12 bg-zinc-900 border-t border-zinc-800 text-center">
         <Link
-          to="/contact"
-          className="inline-flex items-center bg-red-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-red-700 transform hover:scale-105 transition-all duration-300"
+          to="/reels"
+          className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-xl font-extrabold shadow-xl shadow-red-600/30 transition-all hover:scale-105"
         >
-          Go to Contact →
+          <span>View Reels Showcase</span>
+          <ArrowRight className="w-5 h-5" />
         </Link>
       </section>
-    </section>
+    </div>
   );
-};
+}
 
 export default Portfolio;

@@ -1,141 +1,40 @@
-import { MapPin, Phone, Mail, MessageCircle, Instagram, Facebook } from 'lucide-react';
+import React from 'react';
+import ContactSection from '../components/ContactSection';
 import { Link } from 'react-router-dom';
+import { ArrowLeft, Sparkles } from 'lucide-react';
 
 function Contact() {
   return (
-    <div className="min-h-screen bg-gray-50 py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Get In <span className="text-red-600">Touch</span>
+    <div className="min-h-screen bg-zinc-950 text-white">
+      {/* Header Banner */}
+      <section className="py-16 bg-gradient-to-b from-zinc-900 to-zinc-950 border-b border-zinc-800 text-center relative overflow-hidden">
+        <div className="max-w-4xl mx-auto px-4 relative z-10">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/20 text-red-400 text-xs font-semibold uppercase tracking-wider mb-4">
+            <Sparkles className="w-3.5 h-3.5 text-red-500" />
+            <span>24×7 Client Support</span>
+          </div>
+          <h1 className="text-4xl sm:text-5xl font-black text-white tracking-tight mb-4">
+            Contact <span className="text-red-500">Trinetra Digital</span>
           </h1>
-          <div className="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            We’d love to hear from you! Reach out via phone, email, or social media.
+          <p className="text-base sm:text-lg text-zinc-300">
+            Reach out via WhatsApp, phone, email, or send us your inquiry directly through the form below.
           </p>
         </div>
+      </section>
 
-        {/* Contact & Social Info */}
-        <div className="grid md:grid-cols-2 gap-12">
-          {/* Left Side - Contact Info */}
-          <div>
-            <h2 className="text-3xl font-bold mb-6">Contact Information</h2>
-            <div className="space-y-6">
-              <div className="flex items-start">
-                <div className="bg-red-600 text-white p-3 rounded-lg mr-4">
-                  <MapPin size={24} />
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-1">Location</h3>
-                  <p className="text-gray-600">Shujalpur, Madhya Pradesh, India</p>
-                </div>
-              </div>
+      {/* Main Contact Section */}
+      <ContactSection />
 
-              <div className="flex items-start">
-                <div className="bg-red-600 text-white p-3 rounded-lg mr-4">
-                  <Phone size={24} />
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-1">Phone</h3>
-                  <a href="tel:+918815682380" className="text-gray-600 hover:text-red-600">
-                    +91 8815682380
-                  </a>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-red-600 text-white p-3 rounded-lg mr-4">
-                  <Mail size={24} />
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg mb-1">Email</h3>
-                  <a
-                    href="mailto:rbgraphicssjp@gmail.com"
-                    className="text-gray-600 hover:text-red-600 block"
-                  >
-                    rbgraphicssjp@gmail.com
-                  </a>
-                  <a
-                    href="mailto:sandeepparmar38513@gmail.com"
-                    className="text-gray-600 hover:text-red-600 block"
-                  >
-                    sandeepparmar38513@gmail.com
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Side - Social Links */}
-          <div>
-            <h2 className="text-3xl font-bold mb-6">Follow Us</h2>
-            <p className="text-gray-600 mb-6">
-              Stay connected with us on social media for updates and offers.
-            </p>
-
-            <div className="flex flex-col space-y-6">
-              <a
-                href="https://www.instagram.com/trinetradigitalindia?igsh=MW51dWhtbGlhY2l3Yg=="
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center space-x-4 hover:text-red-600 transition-all"
-              >
-                <div className="bg-gradient-to-r from-pink-500 to-yellow-500 text-white p-3 rounded-lg">
-                  <Instagram size={24} />
-                </div>
-                <span className="text-lg font-semibold">Instagram</span>
-              </a>
-
-              <a
-                href="https://www.facebook.com/profile.php?id=61568500974951"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center space-x-4 hover:text-blue-600 transition-all"
-              >
-                <div className="bg-blue-600 text-white p-3 rounded-lg">
-                  <Facebook size={24} />
-                </div>
-                <span className="text-lg font-semibold">Facebook</span>
-              </a>
-
-              <a
-                href="https://wa.me/918815682380"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center space-x-4 hover:text-green-600 transition-all"
-              >
-                <div className="bg-green-600 text-white p-3 rounded-lg">
-                  <MessageCircle size={24} />
-                </div>
-                <span className="text-lg font-semibold">WhatsApp</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        {/* Business Hours */}
-        <div className="mt-16 bg-gradient-to-br from-black to-red-900 text-white p-8 rounded-lg text-center">
-          <h3 className="text-2xl font-bold mb-4">Business Hours</h3>
-          <div className="space-y-2">
-            <p className="text-lg">
-              <span className="font-semibold">Open:</span> 24 Hours a Day
-            </p>
-            <p className="text-lg">
-              <span className="font-semibold">Days:</span> Monday – Sunday (24×7)
-            </p>
-          </div>
-        </div>
-
-        {/* Back to Home Button */}
-        <section className="text-center py-10 bg-gray-50">
-          <Link
-            to="/"
-            className="inline-flex items-center bg-red-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-red-700 transform hover:scale-105 transition-all duration-300"
-          >
-            ← Back to Home
-          </Link>
-        </section>
-      </div>
+      {/* Back to Home Button */}
+      <section className="py-12 bg-zinc-900 border-t border-zinc-800 text-center">
+        <Link
+          to="/"
+          className="inline-flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-white px-8 py-4 rounded-xl font-bold transition-all hover:scale-105"
+        >
+          <ArrowLeft className="w-5 h-5 text-red-500" />
+          <span>Back to Home</span>
+        </Link>
+      </section>
     </div>
   );
 }
