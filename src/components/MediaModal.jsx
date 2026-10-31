@@ -52,6 +52,7 @@ const MediaModal = ({ isOpen, onClose, media }) => {
             <img
               src={media.image || media.poster}
               alt={media.title || 'Portfolio Image'}
+              decoding="async"
               className="max-h-[75vh] w-auto max-w-full object-contain"
             />
           )}

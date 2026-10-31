@@ -3,6 +3,68 @@ import { PORTFOLIO_CATEGORIES, PORTFOLIO_ITEMS } from '../data/portfolioData';
 import MediaModal from './MediaModal';
 import { Search, Maximize2, Sparkles, Filter } from 'lucide-react';
 
+const PortfolioCard = ({ item, onSelect }) => {
+  const [loaded, setLoaded] = useState(false);
+
+  return (
+    <div
+      onClick={() => onSelect(item)}
+      className="group relative bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden cursor-pointer shadow-xl hover:shadow-2xl hover:border-red-500/50 transition-all duration-300 transform hover:-translate-y-1"
+    >
+      {/* Image Container with Aspect Ratio */}
+      <div className="relative aspect-[4/3] overflow-hidden bg-zinc-950">
+        {/* Shimmer skeleton while loading */}
+        <div
+          className={`absolute inset-0 bg-gradient-to-r from-zinc-900 via-zinc-800 to-zinc-900 animate-pulse transition-opacity duration-300 ${
+            loaded ? 'opacity-0 pointer-events-none' : 'opacity-100'
+          }`}
+        />
+
+        <img
+          src={item.image}
+          alt={item.title}
+          loading="lazy"
+          decoding="async"
+          onLoad={() => setLoaded(true)}
+          className={`w-full h-full object-cover group-hover:scale-105 transition-all duration-500 ${
+            loaded ? 'opacity-100' : 'opacity-0'
+          }`}
+        />
+
+        {/* Dark Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+          <span className="text-[10px] font-black uppercase tracking-widest text-red-400 mb-1">
+            {item.category}
+          </span>
+          <h3 className="text-lg font-bold text-white leading-tight mb-2">
+            {item.title}
+          </h3>
+          <p className="text-xs text-zinc-300 line-clamp-2 mb-4">
+            {item.description}
+          </p>
+          <div className="inline-flex items-center gap-1.5 text-xs font-extrabold text-red-400 group-hover:text-red-300">
+            <Maximize2 className="w-4 h-4" />
+            <span>View Full Resolution</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Card Summary */}
+      <div className="p-4 bg-zinc-900 flex items-center justify-between border-t border-zinc-800/60">
+        <div>
+          <h4 className="text-sm font-bold text-white group-hover:text-red-400 transition-colors truncate max-w-[220px]">
+            {item.title}
+          </h4>
+          <span className="text-[11px] text-zinc-400">{item.category}</span>
+        </div>
+        <div className="w-8 h-8 rounded-full bg-zinc-800 text-zinc-300 group-hover:bg-red-600 group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+          <Maximize2 className="w-4 h-4" />
+        </div>
+      </div>
+    </div>
+  );
+};
+
 const PortfolioSection = () => {
   const [activeCategory, setActiveCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
@@ -88,51 +150,11 @@ const PortfolioSection = () => {
         {filteredItems.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredItems.map((item) => (
-              <div
+              <PortfolioCard
                 key={item.id}
-                onClick={() => setSelectedMedia(item)}
-                className="group relative bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden cursor-pointer shadow-xl hover:shadow-2xl hover:border-red-500/50 transition-all duration-300 transform hover:-translate-y-1"
-              >
-                {/* Image Container with Aspect Ratio */}
-                <div className="relative aspect-[4/3] overflow-hidden bg-black">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-
-                  {/* Dark Gradient Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-red-400 mb-1">
-                      {item.category}
-                    </span>
-                    <h3 className="text-lg font-bold text-white leading-tight mb-2">
-                      {item.title}
-                    </h3>
-                    <p className="text-xs text-zinc-300 line-clamp-2 mb-4">
-                      {item.description}
-                    </p>
-                    <div className="inline-flex items-center gap-1.5 text-xs font-extrabold text-red-400 group-hover:text-red-300">
-                      <Maximize2 className="w-4 h-4" />
-                      <span>View Full Resolution</span>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Bottom Card Summary */}
-                <div className="p-4 bg-zinc-900 flex items-center justify-between border-t border-zinc-800/60">
-                  <div>
-                    <h4 className="text-sm font-bold text-white group-hover:text-red-400 transition-colors truncate max-w-[220px]">
-                      {item.title}
-                    </h4>
-                    <span className="text-[11px] text-zinc-400">{item.category}</span>
-                  </div>
-                  <div className="w-8 h-8 rounded-full bg-zinc-800 text-zinc-300 group-hover:bg-red-600 group-hover:text-white flex items-center justify-center transition-colors shrink-0">
-                    <Maximize2 className="w-4 h-4" />
-                  </div>
-                </div>
-              </div>
+                item={item}
+                onSelect={(selected) => setSelectedMedia(selected)}
+              />
             ))}
           </div>
         ) : (

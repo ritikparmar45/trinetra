@@ -4,17 +4,12 @@ import {
   SERVICES 
 } from '../data/servicesData';
 import { 
-  Layout, Sparkles, Flag, Award, Image, Maximize, FileText, BookOpen, 
-  CreditCard, PenTool, Package, Tag, Layers, Film, Video, PlaySquare, 
-  Tv, Activity, ImagePlus, Monitor, PlayCircle, Scissors, Share2, 
-  Target, TrendingUp, Search, ArrowRight, CheckCircle 
+  Layout, Sparkles, Flag, Image, CreditCard, PenTool, Film, 
+  Search, ArrowRight 
 } from 'lucide-react';
 
 const ICON_MAP = {
-  Layout, Sparkles, Flag, Award, Image, Maximize, FileText, BookOpen, 
-  CreditCard, PenTool, Package, Tag, Layers, Film, Video, PlaySquare, 
-  Tv, Activity, ImagePlus, Monitor, PlayCircle, Scissors, Share2, 
-  Target, TrendingUp
+  Layout, Sparkles, Flag, Image, CreditCard, PenTool, Film
 };
 
 const ServicesSection = () => {
@@ -47,15 +42,15 @@ const ServicesSection = () => {
           </h2>
           <div className="w-20 h-1 bg-red-600 mx-auto my-4 rounded-full" />
           <p className="text-base sm:text-lg text-zinc-300 dark:text-zinc-400 font-normal">
-            From political campaign graphics and packaging design to viral 4K video reel edits and YouTube growth creatives.
+            From political campaign graphics and social media posts to visiting cards, logo designs, and viral Instagram reel edits.
           </p>
         </div>
 
         {/* Search & Category Filter Controls */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-10">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 mb-12 max-w-6xl mx-auto">
           
           {/* Category Tabs */}
-          <div className="flex flex-wrap justify-center gap-2 bg-zinc-900/90 p-1.5 rounded-2xl border border-zinc-800 w-full md:w-auto">
+          <div className="flex flex-wrap justify-center gap-2 bg-zinc-900/90 p-1.5 rounded-2xl border border-zinc-800 w-full sm:w-auto">
             {SERVICE_CATEGORIES.map((cat) => (
               <button
                 key={cat.id}
@@ -72,7 +67,7 @@ const ServicesSection = () => {
           </div>
 
           {/* Service Search Bar */}
-          <div className="relative w-full md:w-72">
+          <div className="relative w-full sm:w-72">
             <Search className="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
@@ -94,7 +89,15 @@ const ServicesSection = () => {
 
         {/* Services Grid */}
         {filteredServices.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div
+            className={
+              filteredServices.length === 1
+                ? 'max-w-md mx-auto'
+                : filteredServices.length === 2
+                ? 'grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-3xl mx-auto'
+                : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto'
+            }
+          >
             {filteredServices.map((service) => {
               const IconComponent = ICON_MAP[service.iconName] || Layout;
               const waUrl = `https://wa.me/918815682380?text=Hi%20Trinetra%20Digital,%20I%20am%20interested%20in%20your%20service:%20${encodeURIComponent(service.title)}`;
@@ -102,23 +105,23 @@ const ServicesSection = () => {
               return (
                 <div
                   key={service.id}
-                  className="group relative bg-zinc-900/90 hover:bg-zinc-900 border border-zinc-800/90 hover:border-red-500/50 p-6 rounded-2xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-xl"
+                  className="group relative bg-zinc-900/80 hover:bg-zinc-900 border border-zinc-800/80 hover:border-red-500/50 p-6 sm:p-7 rounded-2xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-xl hover:shadow-2xl hover:shadow-red-600/10 h-full backdrop-blur-sm"
                 >
                   {service.popular && (
-                    <div className="absolute top-4 right-4 bg-red-600/20 border border-red-500/30 text-red-400 text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full flex items-center gap-1">
-                      <Sparkles className="w-3 h-3" />
-                      Popular
+                    <div className="absolute top-4 right-4 bg-red-600/20 border border-red-500/30 text-red-400 text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full flex items-center gap-1 shadow-sm">
+                      <Sparkles className="w-3 h-3 text-red-400" />
+                      <span>Popular</span>
                     </div>
                   )}
 
-                  <div>
+                  <div className="flex-1 flex flex-col">
                     {/* Icon */}
-                    <div className="w-12 h-12 rounded-xl bg-red-600/10 border border-red-500/20 text-red-500 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300">
+                    <div className="w-12 h-12 rounded-xl bg-red-600/10 border border-red-500/20 text-red-500 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300">
                       <IconComponent className="w-6 h-6" />
                     </div>
 
                     {/* Category Label */}
-                    <div className="text-[11px] font-bold text-red-400 uppercase tracking-wider mb-1">
+                    <div className="text-[11px] font-bold text-red-400 uppercase tracking-wider mb-1.5">
                       {service.categoryLabel}
                     </div>
 
@@ -128,7 +131,7 @@ const ServicesSection = () => {
                     </h3>
 
                     {/* Description */}
-                    <p className="text-xs text-zinc-400 leading-relaxed mb-6">
+                    <p className="text-xs text-zinc-400 leading-relaxed mb-6 flex-1">
                       {service.shortDesc}
                     </p>
                   </div>
@@ -138,10 +141,10 @@ const ServicesSection = () => {
                     href={waUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-between w-full pt-4 border-t border-zinc-800/80 text-xs font-bold text-zinc-300 group-hover:text-white transition-colors"
+                    className="inline-flex items-center justify-between w-full pt-4 border-t border-zinc-800/80 text-xs font-bold text-zinc-300 group-hover:text-white transition-colors mt-auto"
                   >
                     <span>Inquire Service</span>
-                    <ArrowRight className="w-4 h-4 text-red-500 transform group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-4 h-4 text-red-500 transform group-hover:translate-x-1.5 transition-transform" />
                   </a>
                 </div>
               );

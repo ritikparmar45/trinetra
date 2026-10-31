@@ -22,7 +22,7 @@ const features = [
     id: 3,
     icon: DollarSign,
     title: 'Affordable Pricing',
-    description: 'Transparent pricing with trial plans starting at ₹149 and custom quote options.',
+    description: 'Transparent pricing with trial plans starting at ₹499 and custom quote options.',
     color: 'text-emerald-500',
     bg: 'bg-emerald-500/10',
   },

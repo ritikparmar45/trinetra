@@ -35,6 +35,8 @@ function About() {
                 <img
                   src={showcaseImg}
                   alt="Trinetra Design Showcase"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
@@ -42,7 +44,7 @@ function About() {
 
               {/* Floating Logo Badge */}
               <div className="absolute -bottom-2 -right-2 bg-zinc-900 border border-zinc-700 p-3 rounded-2xl shadow-xl flex items-center gap-3">
-                <img src={logo} alt="Logo" className="w-10 h-10 object-contain" />
+                <img src={logo} alt="Logo" loading="lazy" decoding="async" className="w-10 h-10 object-contain" />
                 <div className="text-left">
                   <div className="text-xs font-black text-white">Trinetra Digital</div>
                   <div className="text-[10px] text-red-400 font-bold uppercase">Shujalpur, MP</div>

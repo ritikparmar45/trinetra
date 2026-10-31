@@ -90,6 +90,8 @@ const BeforeAfterSlider = () => {
             <img
               src={activeItem.afterImage}
               alt="Final Trinetra Redesign"
+              loading="lazy"
+              decoding="async"
               className="absolute inset-0 w-full h-full object-cover"
             />
             {/* After Label */}
@@ -105,6 +107,8 @@ const BeforeAfterSlider = () => {
               <img
                 src={activeItem.beforeImage}
                 alt="Original Design Draft"
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover max-w-none"
                 style={{ width: containerRef.current ? `${containerRef.current.offsetWidth}px` : '100%' }}
               />

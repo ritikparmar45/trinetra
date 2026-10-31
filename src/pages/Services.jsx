@@ -19,7 +19,7 @@ function Services() {
             Services & <span className="text-red-500">Packages</span>
           </h1>
           <p className="text-base sm:text-lg text-zinc-300">
-            From social media posts and political flex hoardings to viral 9:16 reel editing and complete packaging suites.
+            From social media posts and political banners to visiting cards, logo design, and viral 9:16 reel editing.
           </p>
         </div>
       </section>

@@ -23,10 +23,10 @@
 
 | Plan | Price | Duration | Features |
 | :--- | :--- | :--- | :--- |
-| **Trial** | ₹149 | 5 Days | 1 Custom Footer Frame, 5 Posts |
-| **Silver** | ₹599 | 31 Days | 1 Custom Footer Frame, 35 Posts |
-| **Gold** | ₹2499 | 186 Days | 1 Custom Footer Frame, 45 Posts |
-| **Diamond** | ₹3999 | 365 Days | 1 Custom Footer Frame, 60 Posts (Unlimited) |
+| **Trial** | ₹499 | 5 Days | 1 Custom Footer Frame, 5 Posts |
+| **Silver** | ₹999 | 31 Days | 1 Custom Footer Frame, 35 Posts |
+| **Gold** | ₹4999 | 186 Days | 1 Custom Footer Frame, 45 Posts |
+| **Diamond** | ₹9999 | 365 Days | 1 Custom Footer Frame, 60 Posts (Unlimited) |
 
 ## 🏁 Getting Started
 

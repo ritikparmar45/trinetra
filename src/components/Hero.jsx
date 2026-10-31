@@ -27,6 +27,8 @@ const Hero = () => {
             <img
               src={logo}
               alt="Trinetra Digital India Logo"
+              fetchPriority="high"
+              decoding="async"
               className="w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 object-contain relative z-10 filter drop-shadow-[0_15px_30px_rgba(220,38,38,0.5)] transform group-hover:scale-105 transition-transform duration-500 animate-pulse"
             />
           </div>

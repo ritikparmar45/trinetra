@@ -199,7 +199,7 @@ export const CATEGORY_PACKAGES = [
 export const VERIFIED_SUBSCRIPTION_PLANS = [
   {
     name: 'Trial Plan',
-    price: '₹149',
+    price: '₹499',
     duration: '5 Days',
     features: [
       'Free 1 Custom Footer Frame',
@@ -207,13 +207,13 @@ export const VERIFIED_SUBSCRIPTION_PLANS = [
       'Ad Free',
       'High Resolution Export',
     ],
-    whatsappText: 'Hi, I want to subscribe to the Trial Plan (₹149).',
+    whatsappText: 'Hi, I want to subscribe to the Trial Plan (₹499).',
     color: 'from-zinc-900 to-zinc-800',
     borderColor: 'border-zinc-700',
   },
   {
     name: 'Silver Plan',
-    price: '₹599',
+    price: '₹999',
     duration: '31 Days',
     features: [
       'Free 1 Custom Footer Frame',
@@ -221,13 +221,13 @@ export const VERIFIED_SUBSCRIPTION_PLANS = [
       'Ad Free',
       'Daily Festival & Special Updates',
     ],
-    whatsappText: 'Hi, I want to subscribe to the Silver Plan (₹599).',
+    whatsappText: 'Hi, I want to subscribe to the Silver Plan (₹999).',
     color: 'from-amber-700 via-amber-600 to-yellow-500',
     borderColor: 'border-amber-500',
   },
   {
     name: 'Gold Plan',
-    price: '₹2,499',
+    price: '₹4,999',
     duration: '186 Days',
     popular: true,
     features: [
@@ -237,13 +237,13 @@ export const VERIFIED_SUBSCRIPTION_PLANS = [
       'Priority Turnaround & Support',
       'Source File Access',
     ],
-    whatsappText: 'Hi, I want to subscribe to the Gold Plan (₹2499).',
+    whatsappText: 'Hi, I want to subscribe to the Gold Plan (₹4999).',
     color: 'from-red-900 via-red-700 to-red-600',
     borderColor: 'border-red-500',
   },
   {
     name: 'Diamond Plan',
-    price: '₹3,999',
+    price: '₹9,999',
     duration: '365 Days',
     features: [
       'Free 1 Custom Footer Frame',
@@ -252,7 +252,7 @@ export const VERIFIED_SUBSCRIPTION_PLANS = [
       'VIP Support 24/7',
       'Full Year Access & Revisions',
     ],
-    whatsappText: 'Hi, I want to subscribe to the Diamond Plan (₹3999).',
+    whatsappText: 'Hi, I want to subscribe to the Diamond Plan (₹9999).',
     color: 'from-blue-950 via-indigo-900 to-blue-700',
     borderColor: 'border-blue-500',
   },

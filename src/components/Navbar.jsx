@@ -54,6 +54,8 @@ const Navbar = () => {
                 <img
                   src={logo}
                   alt="Trinetra Digital Logo"
+                  fetchPriority="high"
+                  decoding="async"
                   className="w-9 h-9 object-contain transform group-hover:rotate-6 transition-transform duration-300"
                 />
               </div>

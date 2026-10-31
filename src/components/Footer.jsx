@@ -19,7 +19,7 @@ const Footer = () => {
             <Link to="/" className="flex items-center space-x-3 group">
               <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-red-600 to-black p-0.5 shadow-md">
                 <div className="w-full h-full bg-zinc-950 rounded-[10px] flex items-center justify-center overflow-hidden">
-                  <img src={logo} alt="Trinetra Digital Logo" className="w-8 h-8 object-contain" />
+                  <img src={logo} alt="Trinetra Digital Logo" loading="lazy" decoding="async" className="w-8 h-8 object-contain" />
                 </div>
               </div>
               <span className="text-xl font-extrabold tracking-tight text-white">
